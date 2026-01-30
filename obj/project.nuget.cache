@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1PP33x3qnV4=",
+  "success": true,
+  "projectFilePath": "D:\\Gabriel\\BYU\\ConnectFour\\ConnectFour.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Reginaldo\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.2\\microsoft.aspnetcore.app.internal.assets.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
